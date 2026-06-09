@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALASKA COCKTAIL | Apartadó</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#080808;
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 35px;
+    background:#00d4ff;
+    color:#000;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,.85);
+    backdrop-filter:blur(10px);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:999;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#00d4ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h2{
+    font-size:2.5rem;
+    color:#00d4ff;
+}
+
+.nosotros{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.nosotros img{
+    width:100%;
+    border-radius:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.contacto{
+    text-align:center;
+}
+
+.contacto p{
+    margin:10px 0;
+    font-size:1.1rem;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#050505;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.nosotros{
+    grid-template-columns:1fr;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">ALASKA COCKTAIL</div>
+
+    <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<header>
+
+<div class="hero">
+    <h1>ALASKA COCKTAIL</h1>
+    <p>
+        El match perfecto de sabores.
+        Disfruta bebidas refrescantes, mezclas únicas y momentos inolvidables en Apartadó.
+    </p>
+
+    <a href="#contacto" class="btn">Contáctanos</a>
+</div>
+
+</header>
+
+<section id="nosotros">
+
+<div class="nosotros">
+
+<div>
+    <h2>Sobre Nosotros</h2>
+
+    <br>
+
+    <p>
+        Alaska Cocktail es un espacio creado para quienes buscan sabores únicos,
+        bebidas refrescantes y experiencias diferentes.
+        Cada producto es preparado con dedicación para brindar calidad y un sabor inolvidable.
+    </p>
+
+</div>
+
+<div>
+    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187" alt="">
+</div>
+
+</div>
+
+</section>
+
+<section id="productos">
+
+<div class="titulo">
+    <h2>Nuestros Sabores</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+    <h3>🍓 Frutales</h3>
+    <p>Combinaciones frescas y deliciosas.</p>
+</div>
+
+<div class="card">
+    <h3>🫐 Especiales</h3>
+    <p>Mezclas exclusivas de la casa.</p>
+</div>
+
+<div class="card">
+    <h3>🍍 Tropicales</h3>
+    <p>Sabores que transportan al verano.</p>
+</div>
+
+<div class="card">
+    <h3>🌈 Premium</h3>
+    <p>Experiencias únicas para compartir.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<div class="titulo">
+    <h2>Galería</h2>
+</div>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7">
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd">
+<img src="https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<div class="titulo">
+    <h2>Contáctanos</h2>
+</div>
+
+<div class="contacto">
+
+<p>📍 Cra. 108 #106-17, Apartadó, Antioquia</p>
+
+<p>📞 313 744 3491</p>
+
+<p>🕒 Visítanos y descubre tu sabor favorito.</p>
+
+<br>
+
+<a href="https://wa.me/573137443491" class="btn">
+    Pedir por WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+    © 2026 ALASKA COCKTAIL | Todos los derechos reservados
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573137443491">
+📱
+</a>
+
+</body>
+  </html>
